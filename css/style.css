@@ -578,7 +578,7 @@ html {
 }
 
 .anmelder-container img {
-  height: 300px;
+  height: 200px;
   width: auto;
 
   flex-shrink: 0;
