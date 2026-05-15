@@ -551,3 +551,76 @@ border-width: 0.001em;
 html {
     scroll-behavior: smooth;
 }
+
+/* css for trustpilot anmdelser */
+.anmelder {
+  position: relative;
+  width: 90%;
+  margin: auto;
+
+  overflow: hidden;
+}
+
+.anmelder-container {
+  display: flex;
+  gap: 20px;
+
+  overflow-x: auto;
+  scroll-behavior: smooth;
+
+  padding: 20px;
+
+  scrollbar-width: none;
+}
+
+.anmelder-container::-webkit-scrollbar {
+  display: none;
+}
+
+.anmelder-container img {
+  height: 300px;
+  width: auto;
+
+  flex-shrink: 0;
+
+  border-radius: 20px;
+
+  transition: 0.3s ease;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+
+  object-fit: contain;
+}
+
+.anmelder-container img:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+/* Buttons */
+
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  z-index: 10;
+
+  width: 50px;
+  height: 50px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: black;
+  color: white;
+
+  cursor: pointer;
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  right: 0;
+}
