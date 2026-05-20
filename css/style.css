@@ -312,6 +312,8 @@ margin-right: 100px;
         justify-content: center;
         text-align: center;
         padding-top: 100px;
+
+
     }
 
  .product-corner-box {
@@ -357,7 +359,7 @@ margin-right: 100px;
     border: none;
     width: 200px;
     font-weight: 800;
-    letter-spacing: 3px;
+    letter-spacing: 6px;
       
 }
 
