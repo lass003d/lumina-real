@@ -315,6 +315,69 @@ margin-right: 100px;
 
 
     }
+.info-section {
+  width: 80%;
+  margin: 100px auto;
+}
+
+/* Knapper */
+
+.tab-buttons {
+  display: flex;
+  gap: 20px;
+justify-content: center;
+  margin-bottom: 30px;
+}
+
+.tab-btn {
+  padding: 15px 30px;
+
+  border: none;
+  border-radius: 30px;
+
+  background: #ddd;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  transition: 0.3s ease;
+}
+
+/* Aktiv knap */
+
+.tab-btn.active {
+  background: black;
+  color: white;
+}
+
+/* Hover */
+
+.tab-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Indhold */
+
+.tab-content {
+  display: block;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Aktiv content */
+
+.tab-content.active {
+  display: block;
+}
+
+
 
     .so-section {
         padding: 0;
