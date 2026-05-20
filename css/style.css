@@ -318,6 +318,7 @@ margin-right: 100px;
 .info-section {
   width: 80%;
   margin: 100px auto;
+  max-width: 800px;
 }
 
 /* Knapper */
@@ -360,7 +361,7 @@ justify-content: center;
 /* Indhold */
 
 .tab-content {
-  display: block;
+  display: none;
 
   background: white;
 
@@ -369,6 +370,10 @@ justify-content: center;
   border-radius: 20px;
 
   box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+#specs{
+    line-height: 50px;
 }
 
 /* Aktiv content */
