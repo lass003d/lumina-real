@@ -303,7 +303,7 @@ margin-right: 100px;
         height: 100vh;
         min-height: 600px;
         margin-top: 80px;
-        background-image: url(../img/lumina.png.png);
+        background-image: url(../img/stor.lumina.png);
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
@@ -314,6 +314,80 @@ margin-right: 100px;
         padding-top: 100px;
 
 
+    }
+
+    .so-section {
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        background-color: #f7f5f3;
+        margin-top : 100px;
+        
+    }
+
+    .so-row {
+        display: flex;
+        align-items: stretch;
+        justify-content: space-between;
+        width: 100%;
+        min-height: 520px;
+        margin-bottom: 50px;
+    }
+
+    .so-row.reverse {
+        flex-direction: row-reverse;
+    }
+
+    .so-section .text-block {
+        flex: 0 0 40%;
+        max-width: 40%;
+        padding: 80px 60px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        background-color: #f7f5f3;
+    }
+
+    .so-section .image-block {
+        flex: 1;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .so-row .image-block img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .so-row .left-image img {
+        border-radius: 0 0 0 0;
+    }
+
+    .so-row.reverse .right-image img {
+        border-radius: 0 0 0 0;
+    }
+
+    .so-section .image-block img {
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .so-section .text-block h2 {
+        margin-bottom: 20px;
+        font-size: 2.5rem;
+        font-family: inter, sans-serif;
+        font-weight: 700;
+    }
+
+    .so-section .text-block p {
+        font-size: 1rem;
+        line-height: 1.8;
+        font-family: inter, sans-serif;
     }
 
  .product-corner-box {
