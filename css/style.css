@@ -124,7 +124,7 @@ margin-right: 100px;
     }
 
     body {
-        font-family: var(--font-family);
+        font-family: inter, sans-serif;
         line-height: 1.6;
     }
 
@@ -142,7 +142,6 @@ margin-right: 100px;
         justify-content: space-between;
         z-index: 1000;
         background-color: #a59d9aa9
-        
     }
 
   .header2 {
