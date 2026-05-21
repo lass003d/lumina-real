@@ -209,13 +209,9 @@ margin-right: 100px;
         list-style: none;
         display: flex;
         align-items: center;
-    }
+}
+    
 
-    header2 .navbar2 ul {
-        list-style: none;
-        display: flex;
-        align-items: center;
-    }
 
     header .navbar1 ul li a {
         text-decoration: none;
