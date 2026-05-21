@@ -76,10 +76,7 @@ body {
 margin-bottom: 100px;
 }
 
-.breakline{
-border-color: rgb(138, 132, 132);
-margin: 100px;
-}
+
 
 #breakline-specs{
 border-color: rgb(138, 132, 132);
@@ -197,6 +194,7 @@ margin-right: 100px;
         list-style: none;
         display: flex;
         align-items: center;
+    
     }
 
       header2 .navbar2 ul {
