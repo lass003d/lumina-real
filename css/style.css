@@ -496,23 +496,29 @@ justify-content: center;
 
 .product-corner-box #cart-button {
     background-color: rgb(168, 223, 168);
-    font-size: large;
-    padding: 15px;
+    color: #000;
+    font-size: 16px;
+    padding: 15px 30px;
     border-radius: 30px;
-    margin: 15px;
+    margin: 15px 0 0 0;
     border: none;
-    width: 200px;
+    width: auto;
     font-weight: 800;
-    letter-spacing: 6px;
-      
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.product-corner-box #cart-button:hover {
+    transform: translateY(-2px);
 }
 
 .product-corner-box #delivery-text {
-    margin-top: -10px;
+    margin-top: 10px;
     text-align: right;
     font-size: 10px;
     text-align:right;
-    margin-left: 30px;
+    margin-left: 10px;
 
 
 }
