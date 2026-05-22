@@ -423,6 +423,15 @@ justify-content: center;
         height: 100%;
         object-fit: cover;
         display: block;
+        transition: transform 0.3s ease;
+    }
+
+    .so-row:nth-child(2) .image-block img {
+        transform: translateY(24px);
+    }
+
+    .so-row:nth-child(3) .image-block img {
+        transform: translateY(-24px);
     }
 
     .so-row .left-image img {
