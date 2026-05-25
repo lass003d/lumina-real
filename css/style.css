@@ -208,7 +208,37 @@ margin-right: 100px;
         list-style: none;
         display: flex;
         align-items: center;
-}
+        gap: 12px;
+    }
+
+    header .navbar1 ul .nav-actions {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .nav-actions .icon-btn {
+        background: transparent;
+        border: none;
+        padding: 6px;
+        border-radius: 8px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-actions .icon-btn:hover {
+        background: rgba(0,0,0,0.05);
+        transform: translateY(-2px);
+    }
+
+    .nav-actions img {
+        width: 26px;
+        height: 26px;
+        display: block;
+    }
     
 
 
