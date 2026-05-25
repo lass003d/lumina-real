@@ -6,6 +6,8 @@ const leftBtn = document.querySelector(".left");
 const rightBtn = document.querySelector(".right");
 const buttons = document.querySelectorAll(".tab-btn");
 const contents = document.querySelectorAll(".tab-content");
+const image = document.getElementById("product-image");
+
 // Funktion til at håndtere scroll-knapperne
 
 rightBtn.addEventListener("click", () => {
@@ -57,3 +59,24 @@ buttons.forEach(button => {
   });
 
 });
+
+
+function changeColor(color) {
+
+    const hero = document.querySelector(".hero1");
+
+    if (color === "rose") {
+        hero.style.backgroundImage =
+        "url('img/rose.png')";
+    }
+
+    if (color === "green") {
+        hero.style.backgroundImage =
+        "url('img/olive.png')";
+    }
+
+    if (color === "black") {
+        hero.style.backgroundImage =
+        "url('img/sort.png')";
+    }
+}
