@@ -174,7 +174,6 @@ margin-right: 100px;
         color: black;
     }
 
-
     /* Brand name */
     header .brand {
         font-size: var(--font-size-xxl);
@@ -195,14 +194,11 @@ margin-right: 100px;
         align-items: center;
     
     }
-
       header2 .navbar2 ul {
         list-style: none;
         display: flex;
         align-items: center;
     }
-
-
 
       header .navbar1 ul {
         list-style: none;
@@ -212,10 +208,15 @@ margin-right: 100px;
     }
 
     header .navbar1 ul .nav-actions {
-        margin-left: auto;
+        margin-left: 0;
         display: flex;
         align-items: center;
-        gap: 10px;
+        gap: 28px;
+        position: absolute;
+        right: 5%;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 1100;
     }
 
     .nav-actions .icon-btn {
@@ -240,8 +241,6 @@ margin-right: 100px;
         display: block;
     }
     
-
-
     header .navbar1 ul li a {
         text-decoration: none;
         font-size: var(--font-size-base);
@@ -271,7 +270,6 @@ margin-right: 100px;
         color: var(--secondary-color);
         text-decoration: underline;
     }
-
 
 .produkt-farve {
     display: flex;
@@ -322,17 +320,12 @@ margin-right: 100px;
 .workshop-btn .icon-kurv {
     max-width: 30px;
     margin: 25px
-
-
 }
 
 .workshop-btn .icon-search {
     max-width: 20px;
     margin: 25px;
-   
 }
-
-
     .workshop-btn:hover {
         background-color: var(--secondary-color);
         transform: translateY(-2px);
@@ -437,9 +430,6 @@ justify-content: center;
 .tab-content.active {
   display: block;
 }
-
-
-
     .so-section {
         padding: 0;
         display: flex;
@@ -582,8 +572,6 @@ justify-content: center;
     font-size: 10px;
     text-align:right;
     margin-left: 10px;
-
-
 }
 
     .hero-content h1 {
