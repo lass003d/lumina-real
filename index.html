@@ -19,16 +19,11 @@
 <body>
     <!-- Header med navigation -->
     <header>
-        <!-- Brand name -->
-       
         <img src="img/lumina-logo.png" class="brand" alt="logo">
-        
 
-        <!-- Skjult checkbox til mobile menu -->
         <input type="checkbox" id="menu-bar">
         <label for="menu-bar">Menu</label>
 
-        <!-- Navigation -->
         <nav class="navbar1">
           <ul>
             <li><a href="#">Produkter</a></li>
@@ -45,154 +40,112 @@
             </li>
           </ul>
         </nav>
-
-       <nav class="sub-menu">
-
-       </nav>
-
-
-
-        <!-- Workshop button -->
-
-    <section class="workshop-btn">
-    
-    
-    
-    </section>
     </header>
 
     <!-- Hero Section -->
-  <section class="hero1">
-    <div class="hero-content">
-        <h1>LUMINA ONE.</h1>
-        <i>Kompakt og bærbar - for en medrivende lytteoplevelse</i>
-    </div>
+    <section class="hero1">
+        <div class="hero-content">
+            <h1>LUMINA ONE.</h1>
+            <i>Kompakt og bærbar - for en medrivende lytteoplevelse</i>
+        </div>
 
-    <div class="product-corner-box">
-        <h2 id="lumina-one">LUMINA ONE</h2>
-        <p id="vaterproof">Vandtæt udendørs højttaler</p>
-        <p id="color"> Farve: Dusty Rose</p>
-        <div id="price-tag">1499,-</div>
+        <aside class="product-corner-box">
+            <h2 id="lumina-one">LUMINA ONE</h2>
+            <p id="vaterproof">Vandtæt udendørs højttaler</p>
+            <p id="color">Farve: Dusty Rose</p>
+            <div id="price-tag">1499,-</div>
+            <div class="produkt-farve">
+                <span class="farve-prik rose" onclick="changeColor('rose')"></span>
+                <span class="farve-prik green" onclick="changeColor('green')"></span>
+                <span class="farve-prik black" onclick="changeColor('black')"></span>
+            </div>
+            <button id="cart-button">Læg i kurv</button>
+            <p id="delivery-text">Forventet leveringstid: 2-6 hverdage</p>
+        </aside>
+    </section>
 
-        <div class="produkt-farve">
+    <section class="info-section">
+        <div class="tab-buttons">
+            <button class="tab-btn active" data-tab="description">Beskrivelse</button>
+            <button class="tab-btn" data-tab="specs">Specifikationer</button>
+        </div>
 
-    <span class="farve-prik rose" onclick="changeColor('rose')"></span>
+        <article class="tab-content active" id="description">
+            <h2>Lumina One</h2>
+            <p>Lumina One er en premium bluetooth højtaler med kraftfuld lyd, elegant design og lang batteritid. Den er perfekt til både indendørs og udendørs brug, og tilbyder en trådløs lytteoplevelse i topklasse. Med sin robuste konstruktion og vandtætte design er Lumina One klar til at følge dig på alle dine eventyr, uanset om det er ved poolen, på stranden eller derhjemme.</p>
+        </article>
 
-    <span class="farve-prik green" onclick="changeColor('green')"></span>
+        <article class="tab-content" id="specs">
+            <section class="spec-section">
+                <h3>Design & Materialer</h3>
+                <ul>
+                    <li>3 forskellige farvevarianter</li>
+                </ul>
+                <p>Dusty Rose – Sage Green – Black</p>
+                <ul>
+                    <li>Vægt – 3 kg</li>
+                    <li>Vandafvisende overflade – IPX5</li>
+                    <li>Integreret ambient-lys</li>
+                </ul>
+                <p>Chill mode</p>
+                <p>Party mode</p>
+                <p>Sunset mode</p>
+            </section>
 
-    <span class="farve-prik black" onclick="changeColor('black')"></span>
+            <section class="spec-section">
+                <h3>Parring & Bluetooth</h3>
+                <ul>
+                    <li>Bluetooth version 5.3</li>
+                    <li>Bluetooth rækkevidde – 35 meter</li>
+                    <li>Stereo pairing – connect med andre enheder</li>
+                    <li>App-kompatibilitet (iOS & Android)</li>
+                </ul>
+            </section>
 
-</div>
+            <section class="spec-section">
+                <h3>Batteri & Lyd</h3>
+                <ul>
+                    <li>Batteritid: Op til 18 timer</li>
+                    <li>Opladning USB-C</li>
+                    <li>Batteritype: Genopladeligt lithium-batteri</li>
+                    <li>Solcelle-panel til forlængelse af levetid</li>
+                    <li>Lydstyrke op mod 100 dB</li>
+                </ul>
+            </section>
+        </article>
+    </section>
 
+    <section class="so-section">
+        <article class="so-row">
+            <div class="image-block left-image">
+                <img src="img/pool.imgg.png" alt="Trådløs parring">
+            </div>
+            <div class="text-block">
+                <h2 id="pool-tekst">Trådløs parring</h2>
+                <p id="pool-tekst2">Med LUMINA ONE slipper du for synlige ledninger. Højtaleren oplades nemt via det medfølgende USB-C kabel, eller ved hjælp af solen. Dette betyder også at den efter fuld opladning, har en samlet batterilevetid op til 18 timer.</p>
+            </div>
+        </article>
 
-        <button  id="cart-button">Læg i kurv</button>
-        <p id="delivery-text">Forventet leveringstid: 2-6 hverdage</p>
-    </div>
-</section>
-<section class="info-section">
+        <article class="so-row">
+            <div class="text-block">
+                <h2 id="so-tekst">Tag lyden med på farten – både inde og ude</h2>
+                <p id="so-tekst2">Du kan bruge højtaleren hvor du vil, om det på ved poolen, ved stranden eller derhjemme. Med dens kompakte design er den altid nem at transportere med.</p>
+            </div>
+            <div class="image-block right-image">
+                <img src="img/so.img.png" alt="Højtaler ved sø">
+            </div>
+        </article>
 
-  <div class="tab-buttons">
-    <button class="tab-btn active" data-tab="description">
-      Beskrivelse
-    </button>
-
-    <button class="tab-btn" data-tab="specs">
-      Specifikationer
-    </button>
-  </div>
-
-  <!-- BESKRIVELSE -->
-  <div class="tab-content active" id="description">
-
-    <h2>Lumina One</h2>
-
-    <p>
-      Lumina One er en premium bluetooth højtaler med
-      kraftfuld lyd, elegant design og lang batteritid. Den er perfekt til både indendørs og udendørs brug, 
-      og tilbyder en trådløs lytteoplevelse i topklasse. Med sin robuste konstruktion og vandtætte design er Lumina One 
-      klar til at følge dig på alle dine eventyr, uanset om det er ved poolen, på stranden eller derhjemme.
-    </p>
-
-  </div>
-
-  <!-- SPECIFIKATIONER -->
-  <div class="tab-content" id="specs">
-    <div class="spec-section">
-      <h3>Design & Materialer</h3>
-      <ul>
-        <li>3 forskellige farvevarianter</li>
-      </ul>
-      <p>Dusty Rose – Sage Green – Black</p>
-      <ul>
-        <li>Vægt – 3 kg</li>
-        <li>Vandafvisende overflade – IPX5</li>
-        <li>Integreret ambient-lys</li>
-      </ul>
-      <p>Chill mode</p>
-      <p>Party mode</p>
-      <p>Sunset mode</p>
-    </div>
-
-    <div class="spec-section">
-      <h3>Parring & Bluetooth</h3>
-      <ul>
-        <li>Bluetooth version 5.3</li>
-        <li>Bluetooth rækkevidde – 35 meter</li>
-        <li>Stereo pairing – connect med andre enheder</li>
-        <li>App-kompatibilitet (iOS & Android)</li>
-      </ul>
-    </div>
-
-    <div class="spec-section">
-      <h3>Batteri & Lyd</h3>
-      <ul>
-        <li>Batteritid: Op til 18 timer</li>
-        <li>Opladning USB-C</li>
-        <li>Batteritype: Genopladeligt lithium-batteri</li>
-        <li>Solcelle-panel til forlængelse af levetid</li>
-        <li>Lydstyrke op mod 100 dB</li>
-      </ul>
-    </div>
-  </div>
-
-</section>
-
-
-
-<section class="so-section">
-  <div class="so-row">
-    <div class="image-block left-image">
-      <img src="img/pool.imgg.png" alt="Trådløs parring">
-    </div>
-    <div class="text-block">
-      <h2 id="pool-tekst">Trådløs parring</h2>
-      <p id="pool-tekst2">Med LUMINA ONE slipper du for synlige ledninger. Højtaleren oplades nemt via det medfølgende USB-C kabel, eller ved hjælp af solen. Dette betyder også at den efter fuld opladning, har en samlet batterilevetid op til 18 timer.</p>
-    </div>
-  </div>
-
-  <div class="so-row">
-    <div class="text-block">
-      <h2 id="so-tekst">Tag lyden med på farten – både inde og ude</h2>
-      <p id="so-tekst2">Du kan bruge højtaleren hvor du vil, om det på ved poolen, ved stranden eller derhjemme. Med dens kompakte design er den altid nem at transportere med.</p>
-    </div>
-    <div class="image-block right-image">
-      <img src="img/so.img.png" alt="Højtaler ved sø">
-    </div>
-  </div>
-
-  <div class="so-row">
-    <div class="image-block left-image">
-      <img src="img/bad.img.png" alt="Højtaler i bad">
-    </div>
-    <div class="text-block">
-      <h2 id="bad-tekst">Vandtæt design</h2>
-      <p id="bad-tekst2">Med Lumina One kan du tage musikken med på badeværelset, på stranden eller ved poolen. Med dens vandtætte design er den klar til at følge dig på alle dine eventyr, uden at du skal bekymre dig om skader grundet fugt, regn eller vand</p>
-    </div>
-  </div>
-</section>
-
-</section>
-
+        <article class="so-row">
+            <div class="image-block left-image">
+                <img src="img/bad.img.png" alt="Højtaler i bad">
+            </div>
+            <div class="text-block">
+                <h2 id="bad-tekst">Vandtæt design</h2>
+                <p id="bad-tekst2">Med Lumina One kan du tage musikken med på badeværelset, på stranden eller ved poolen. Med dens vandtætte design er den klar til at følge dig på alle dine eventyr, uden at du skal bekymre dig om skader grundet fugt, regn eller vand</p>
+            </div>
+        </article>
+    </section>
 
 <section class="reviews-section">
     <h3 id="kunder">Læs hvad vores kunder siger om LUMINA ONE</h3>
