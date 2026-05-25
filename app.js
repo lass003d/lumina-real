@@ -64,19 +64,20 @@ buttons.forEach(button => {
 function changeColor(color) {
 
     const hero = document.querySelector(".hero1");
+    const colorLabel = document.getElementById("color");
 
     if (color === "rose") {
-        hero.style.backgroundImage =
-        "url('img/rose.png')";
+        hero.style.backgroundImage = "url('img/rose.png')";
+        if (colorLabel) colorLabel.textContent = "Farve: Dusty Rose";
     }
 
     if (color === "green") {
-        hero.style.backgroundImage =
-        "url('img/olive.png')";
+        hero.style.backgroundImage = "url('img/olive.png')";
+        if (colorLabel) colorLabel.textContent = "Farve: Olive";
     }
 
     if (color === "black") {
-        hero.style.backgroundImage =
-        "url('img/sort.png')";
+        hero.style.backgroundImage = "url('img/sort.png')";
+        if (colorLabel) colorLabel.textContent = "Farve: Sort";
     }
 }
