@@ -7,6 +7,7 @@ const rightBtn = document.querySelector(".right");
 const buttons = document.querySelectorAll(".tab-btn");
 const contents = document.querySelectorAll(".tab-content");
 const image = document.getElementById("product-image");
+const cartButton = document.getElementById("cart-button");
 
 // Funktion til at håndtere scroll-knapperne
 
@@ -28,7 +29,6 @@ rightBtn.addEventListener("click", () => {
 
 });
 
-"use strict";
 
 
 
@@ -60,7 +60,6 @@ buttons.forEach(button => {
 
 });
 
-
 function changeColor(color) {
 
     const hero = document.querySelector(".hero1");
@@ -81,3 +80,8 @@ function changeColor(color) {
         if (colorLabel) colorLabel.textContent = "Farve: Sort";
     }
 }
+
+
+cartButton.addEventListener("click", function () {
+    alert("Varen er lagt i kurven");
+});
