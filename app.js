@@ -82,6 +82,7 @@ function changeColor(color) {
 }
 
 
+
 cartButton.addEventListener("click", function () {
     alert("Varen er lagt i kurven");
 });
