@@ -326,6 +326,12 @@ justify-content: center;
         margin-bottom: 50px;
     }
 
+    #pool {
+        border-radius: 20x;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        
+    }
+
     .so-row.reverse {
         flex-direction: row-reverse;
     }
@@ -351,16 +357,7 @@ justify-content: center;
         width: 100%;
         height: 100%;
         object-fit: cover;
-        transition: transform 0.3s ease;
         border-radius: 20px;
-    }
-
-    .so-row:nth-child(2) .image-block img {
-        transform: translateY(24px);
-    }
-
-    .so-row:nth-child(3) .image-block img {
-        transform: translateY(-24px);
     }
 
     .so-row .left-image img {
@@ -390,9 +387,6 @@ justify-content: center;
 
 
 }
-
-
-
     .so-section .text-block h2 {
         margin-bottom: 20px;
         font-size: 2.5rem;
