@@ -60,6 +60,8 @@ buttons.forEach(button => {
 
 });
 
+
+
 function changeColor(color) {
 
     const hero = document.querySelector(".hero1");
