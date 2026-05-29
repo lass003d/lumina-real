@@ -17,6 +17,7 @@ Figma - til design og prototyping
 
 
 ![billede af mappestruktur](img/struktur.png)
+
 Projektet er opbygget med en overskuelig mappestruktur.
 HTML-filen fungerer som hovedsiden for landingpagen. 
 CSS-mappen indeholder style.css, som bruges til design og styling af siden
