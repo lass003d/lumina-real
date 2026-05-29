@@ -35,3 +35,4 @@ Farveskift på produktbilleder
 Validering:
 ![html validering](img/htmlval.png)
 
+![css validering](img/cssval.png)
