@@ -153,13 +153,10 @@ body {
 .farve-prik {
     width: 22px;
     height: 22px;
-
+    margin-left: 8px;
     border-radius: 50%;
-
     cursor: pointer;
-
     border: 2px solid #ccc;
-
     transition: transform 0.2s ease;
 }
 
@@ -383,12 +380,6 @@ justify-content: center;
     font-weight: 100;
     }
 
-
-  .product-corner-box #vaterproof {
-    margin: 10px
-
-  }
-
   .product-corner-box #color {
     margin: 10px
 
@@ -403,18 +394,17 @@ justify-content: center;
 }
 
 .product-corner-box #cart-button {
-    background-color: rgb(168, 223, 168);
+      background-color: rgb(168, 223, 168);
     color: #000;
     font-size: 16px;
     padding: 15px 30px;
     border-radius: 30px;
-    margin: 15px 0 0 0;
+    margin-top: 15px;
+    margin-left: 0;
     border: none;
-    width: auto;
     font-weight: 800;
     letter-spacing: 1px;
     cursor: pointer;
-    transition: transform 0.3s ease;
 }
 
 .product-corner-box #cart-button:hover {
@@ -527,7 +517,7 @@ justify-content: center;
 
 .footer h2,
 .footer h3 {
-  margin-bottom: 15px;
+  margin-bottom: 115px;
   color: white;
 }
 
