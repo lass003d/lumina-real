@@ -33,7 +33,7 @@ Farveskift på produktbilleder
 “Læg i kurv” funktion med alert-besked
 
 
-Validering:
+HTML og CSS-koden er valideret med W3C for at sikre en fejlfri kode, der er få warnings men ingen error
 ![html validering](img/htmlval.png)
 
 ![css validering](img/cssval.png)
