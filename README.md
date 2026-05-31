@@ -1,6 +1,6 @@
 LUMINA ONE, eksamens PROJEKT
 
-!. Semester 
+1. Semester 
 
 Lasse Sællingvraa Hjort
 
